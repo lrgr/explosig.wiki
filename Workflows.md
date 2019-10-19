@@ -1,4 +1,4 @@
-Workflows are an extension (or reduction) of vueplotlib's history features. A workflow is an interaction history that filters out interactions dependent on a particular set of variables.
+Workflows are an extension (or reduction) of vueplotlib's history features. A workflow is an interaction history that filters out interactions that are dependent on a particular set of variables.
 
 For example, if working with data involving mutation signatures across samples, perhaps we want to run our steps on a new set of samples. In this case, a desired workflow would filter out all interactions dependent on the samples variable. This means that the workflow will generalize to a new set of samples, and will not contain references to the set of samples on which the original interactions were performed.
 
